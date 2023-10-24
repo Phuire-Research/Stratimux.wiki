@@ -1,1 +1,1 @@
-Welcome to the STRX wiki!
+PUNT
